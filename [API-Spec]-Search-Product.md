@@ -1,4 +1,4 @@
-Service สำหรับค้นหาข้อมูลสินค้า
+ใช้สำหรับค้นหาข้อมูลสินค้า
 ### Request URL
 http://localhost/products/search[?keyword][&title][&mpn][&category][&brand][&page][&size]
 
