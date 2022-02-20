@@ -2,5 +2,4 @@
 
 
 ### Endpoint
-GET 
-รบกวนตรวจสอบการ Sync Coupon  ตามด้านล่างนี้
+* GET  "/products/search[?keyword][&title][&mpn][&category][&brand][&page][&size]"
