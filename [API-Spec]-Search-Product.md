@@ -20,7 +20,7 @@ http://localhost/products/search[?keyword][&title][&mpn][&category][&brand][&pag
 ### Response parameters
 ***
 |Field|Data Type|Description|
-|---|---|---|---|
+|---|---|---|
 |success                 |boolean  |true|
 |status                  |number   |200 success|
 |message                 |number   |Not found products|
