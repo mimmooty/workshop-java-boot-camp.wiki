@@ -4,14 +4,17 @@ http://localhost/products/search[?keyword][&title][&mpn][&category][&brand][&api
 
 ### Request parameters
 ***
-* keyword                  string    A search keyword phrase is required in addition to one of the identifiers below.
-* title (optional)         string    The title of the product(s).
-* mpn (optional)           string    The MPN (manufacturers part number) of the product(s).
-* category (optional)      string    The category of the product(s).
-* brand (optional)         string    The Brand of the product(s).
-* api_key (optional)       string    You can include your api key in the request or in the header.
-* page                     number    The page of product(s).
-* size                     number    Number of product of one page.
+|Field|Param Type|Data Type|Description|
+|---|---|---|---|
+|Authorization       |header  |string   |Basic Authorization |
+|api_key (optional)  |header  |string   |You can include your api key in the request or in the header.|
+|keyword             |query   |string   |A search keyword phrase is required in addition to one of the identifiers below.|
+|title (optional)    |query   |string   |The title of the product(s).|
+|mpn (optional)      |query   |string   |The MPN (manufacturers part number) of the product(s).|
+|category (optional) |query   |string   |The category of the product(s).|
+|brand (optional)    |query   |string   |The Brand of the product(s).|
+|page                |query   |number   |The page of product(s).|
+|size                |query   |number   |Number of product of one page.|
 
 
 ### Response parameters
