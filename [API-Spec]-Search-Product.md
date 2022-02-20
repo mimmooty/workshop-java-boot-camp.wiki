@@ -1,4 +1,4 @@
-Search Product เป็น API สำหรับค้นหาข้อมูลสินค้า
+Service สำหรับค้นหาข้อมูลสินค้า
 ### Request URL
 http://localhost/products/search[?keyword][&title][&mpn][&category][&brand][&page][&size]
 
