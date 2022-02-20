@@ -19,7 +19,24 @@ http://localhost/products/search[?keyword][&title][&mpn][&category][&brand][&pag
 
 ### Response parameters
 ***
-* totalItems number    
-* totalPages number    
-* currentPage number    
-* products    List [...]
+|Field|Data Type|Description|
+|---|---|---|---|
+|success                 |boolean  |true|
+|status                  |number   |200 success|
+|message                 |number   |Not found products|
+|totalItems              |number   ||
+|totalPages              |number   ||
+|currentPage             |number   ||
+|products                |List of Object   ||
+|ean                     |number   |International Article Number is a standard describing a barcode symbology and numbering system used in global trade to identify a specific retail product type|
+|title                   |string   ||
+|description             |string   ||
+|brand                   |string   ||
+|mpn                     |string   ||
+|color                   |string   ||
+|size                    |string   ||
+|dimension               |string   ||
+|weight                  |number   ||
+|currency                |string   ||
+|price                   |number   ||
+|image                   |List of String   ||
