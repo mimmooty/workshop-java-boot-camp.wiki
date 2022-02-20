@@ -20,21 +20,3 @@ http://localhost/products/search[?keyword][&title][&mpn][&category][&brand][&api
 * totalPages number    
 * currentPage number    
 * products    List [...]
-
-
-
-
-## Request
-{
-"keyword": "NMD",
-
-}
-## Response
-
-{
-"success": true,
-"status": 200,
-"item": [{
-
-},{}]
-}
