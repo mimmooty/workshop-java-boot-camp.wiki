@@ -1,6 +1,6 @@
 Search Product เป็น API สำหรับค้นหาข้อมูลสินค้า
 ### Request URL
-http://localhost/products/search[?keyword][&title][&mpn][&category][&brand][&api_key]
+http://localhost/products/search[?keyword][&title][&mpn][&category][&brand][&page][&size]
 
 ### Request parameters
 ***
