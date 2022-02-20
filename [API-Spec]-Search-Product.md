@@ -1,12 +1,12 @@
 ## Overview
 Search Product เป็น API สำหรับค้นหาข้อมูลสินค้า
 ### Request URL
-https://api.apigenius.io/products/search[?keyword][&title][&mpn][&category][&brand][&api_key]
+http://localhost/products/search[?keyword][&title][&mpn][&category][&brand][&api_key]
 
 ### Request parameters
 ***
-* keyword string A search keyword phrase is required in addition to one of the identifiers below.
-* title (optional) string    The title of the product(s).
+* keyword                  string    A search keyword phrase is required in addition to one of the identifiers below.
+* title (optional)         string    The title of the product(s).
 * mpn (optional)           string    The MPN (manufacturers part number) of the product(s).
 * category (optional)      string    The category of the product(s).
 * brand (optional)         string    The Brand of the product(s).
